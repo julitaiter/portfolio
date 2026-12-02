@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { DestinationLink } from '@/components/destination-link';
 import { Tags } from '@/components/ui';
 import { profile, technologyLabel, translations } from '@/lib/content';
 import { requireLocale } from '@/lib/i18n';
@@ -69,7 +70,18 @@ export default async function ProjectDetail({ params }: Props) {
           </section>
         )}
         {copy.note && <p className="panel text-muted">{copy.note}</p>}
-        {links.length > 0 && <section><h2 className="section-title mb-3">{t.links}</h2><ul role="list" className="flex flex-wrap gap-2">{links.map(({ url, label }) => <li key={label}><a className="button" href={url}>{label}</a></li>)}</ul></section>}
+        {links.length > 0 && (
+          <section>
+            <h2 className="section-title mb-3">{t.links}</h2>
+            <ul role="list" className="flex flex-wrap gap-2">
+              {links.map(({ url, label }) => (
+                <li key={label}>
+                  <DestinationLink className="button" href={url} newTabLabel={t.newTab}>{label}</DestinationLink>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </article>
     </main>
   );

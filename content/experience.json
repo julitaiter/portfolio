@@ -7,8 +7,8 @@
     },
     "start": "2023-05",
     "summary": {
-      "es": "Desarrollo aplicaciones internas con Python y Django. Implemento reglas de negocio, APIs REST con DRF, automatizaciones e integraciones con Microsoft 365. Trabajo con SQL y despliego servicios en Linux con Docker.",
-      "en": "I build internal applications with Python and Django, implementing business rules, REST APIs with DRF, automation, and Microsoft 365 integrations. I work with SQL and deploy services on Linux with Docker."
+      "es": "Implemento reglas de negocio con Python y Django, APIs REST con Django REST Framework y consultas SQL. Integro servicios de Microsoft 365 y despliego aplicaciones en Linux con Docker.",
+      "en": "I implement business rules with Python and Django, build REST APIs with Django REST Framework, and write SQL queries. I integrate Microsoft 365 services and deploy applications on Linux with Docker."
     },
     "technologies": [
       "python",
@@ -30,8 +30,8 @@
     "start": "2022-10",
     "end": "2023-04",
     "summary": {
-      "es": "Desarrollo y mantenimiento de aplicaciones internas en C# conectadas a SQL Server.",
-      "en": "Development and maintenance of internal C# applications backed by SQL Server."
+      "es": "Desarrollé y mantuve aplicaciones internas en C# con SQL Server.",
+      "en": "I developed and maintained internal C# applications backed by SQL Server."
     },
     "technologies": [
       "csharp",

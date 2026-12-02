@@ -13,10 +13,12 @@
     "en": "Buenos Aires, Argentina"
   },
   "summary": {
-    "es": "Desarrollo aplicaciones web para procesos de negocio. Mi trabajo abarca APIs REST, integraciones, automatización e interfaces para herramientas internas.",
-    "en": "I build web applications for business workflows, including REST APIs, integrations, automation, and interfaces for internal tools."
+    "es": "Desarrollo sistemas internos de negocio: diseño APIs REST, trabajo con datos en SQL y automatizo procesos. Mi experiencia en integraciones incluye Microsoft Entra ID y Microsoft Graph.",
+    "en": "I build internal business systems, design REST APIs, work with data in SQL, and automate workflows. My integration experience includes Microsoft Entra ID and Microsoft Graph."
   },
   "links": {
-    "github": "https://github.com/julitaiter"
+    "github": "https://github.com/julitaiter",
+    "linkedin": "https://www.linkedin.com/in/julian-taiter",
+    "email": "taiter.julian.2002@gmail.com"
   }
 }

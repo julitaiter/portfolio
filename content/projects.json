@@ -1,5 +1,60 @@
 [
   {
+    "id": "bondiala",
+    "slug": "bondiala",
+    "type": "personal",
+    "status": "mvp",
+    "published": true,
+    "featured": true,
+    "featuredOrder": 3,
+    "catalogOrder": 3,
+    "categories": ["fullstack", "geospatial"],
+    "technologies": ["nextjs", "react", "typescript", "python", "django", "drf", "postgresql"],
+    "disclosure": "public",
+    "content": {
+      "es": {
+        "name": "Bondiala",
+        "subtitle": "Registro de viajes en colectivo y colección de paradas",
+        "summary": "Explorá líneas, ramales y sentidos en el mapa. Registrá viajes en recorridos habilitados y sumá a tu colección las paradas del tramo.",
+        "description": "La selección de paradas de subida y bajada se sincroniza entre el mapa y la lista. El servidor verifica que pertenezcan al mismo recorrido y estén en el orden correcto antes de acreditar las paradas recorridas.",
+        "highlights": [
+          "Catálogo de recorridos con trazados, paradas e indicadores de disponibilidad.",
+          "Historial privado, progreso por línea, ramal y sentido, y premios por completar recorridos."
+        ],
+        "architecture": "El frontend en Next.js, React y TypeScript usa MapLibre GL para el mapa y consume una API de Django REST Framework. PostgreSQL/PostGIS almacena el historial y los datos geográficos. Un CSV maestro define el catálogo y el GeoJSON de BA Data aporta geometrías y paradas a recorridos existentes.",
+        "challenges": [
+          "Registro idempotente. Reintentar una misma solicitud devuelve su resultado anterior. Una transacción registra el viaje y acredita las paradas nuevas. Un viaje posterior puede guardarse sin volver a premiar paradas ya acreditadas en esa línea.",
+          "Asociación geoespacial. El procesamiento ordena paradas sobre la geometría del recorrido usando el sentido, la distancia y evidencia de corredores compartidos. Las asociaciones dudosas quedan registradas y las ambigüedades críticas bloquean el registro de viajes.",
+          "Preservación del historial. Cuando se verifica una equivalencia entre una parada histórica y una oficial, un alias permite reconocerla en viajes futuros sin reescribir viajes, avances ni puntos anteriores."
+        ],
+        "limitations": [
+          "MVP local con cobertura parcial. La fuente oficial de paradas declara alcance CABA. Solo se pueden registrar viajes en recorridos con trazado y una secuencia oficial utilizable.",
+          "El registro de viajes requiere conexión. Quedan pendientes trazados y asociaciones espaciales, además de la puesta en operación de servicios como SMTP."
+        ]
+      },
+      "en": {
+        "name": "Bondiala",
+        "subtitle": "Bus trip tracking and stop collection",
+        "summary": "Explore bus lines, route variants, and directions on a map. Log trips on eligible routes and collect the stops along each trip.",
+        "description": "Boarding and alighting selections stay in sync between the map and the stop list. Before crediting stops, the server checks that both stops belong to the same route and appear in the correct order.",
+        "highlights": [
+          "Route catalog with paths, stops, and indicators showing whether trips can be logged.",
+          "Private trip history, progress by line, route variant, and direction, and rewards for completing routes."
+        ],
+        "architecture": "The Next.js, React, and TypeScript frontend uses MapLibre GL for the map and consumes a Django REST Framework API. PostgreSQL/PostGIS stores trip history and geographic data. A master CSV defines the catalog, and GeoJSON from BA Data adds geometry and stops to existing routes.",
+        "challenges": [
+          "Idempotent trip logging. Retrying the same request returns its previous result. A transaction logs the trip and credits new stops. Later trips can still be recorded without awarding points again for stops already credited on that line.",
+          "Geospatial matching. Processing orders stops along the route geometry using direction, distance, and evidence of shared corridors. Uncertain matches are logged for review, and critical ambiguities prevent trip logging.",
+          "Preserving trip history. When a historical stop is verified to match an official stop, an alias lets future trips recognize the match while preserving existing trips, progress, and points."
+        ],
+        "limitations": [
+          "Local MVP with partial coverage. The official stop source covers the City of Buenos Aires. Trip logging is available only on routes with a path and a usable official stop sequence.",
+          "Logging trips requires an internet connection. Route geometry, spatial matches, and operational services such as production email delivery are still pending."
+        ]
+      }
+    }
+  },
+  {
     "id": "fulbacho",
     "slug": "fulbacho",
     "type": "personal",

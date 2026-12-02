@@ -50,3 +50,21 @@ test('combines filters, supports clearing and preserves publication order', () =
   assert.deepEqual(filterProjects(published, '', 'django'), published);
   assert.deepEqual(filterProjects(published, '', ''), published);
 });
+
+test('publishes the bilingual Bondiala MVP in the catalog, filters, and featured projects', () => {
+  const catalog = schema.parse(source);
+  const project = catalog.find(({ slug }) => slug === 'bondiala');
+  assert.ok(project);
+  assert.equal(project.published, true);
+  assert.equal(project.disclosure, 'public');
+  assert.equal(project.status, 'mvp');
+  assert.equal(project.links, undefined);
+  assert.match(project.content.es.limitations?.join(' ') ?? '', /MVP local con cobertura parcial/);
+  assert.match(project.content.en.limitations?.join(' ') ?? '', /Local MVP with partial coverage/);
+
+  const published = publishedProjects(catalog);
+  assert.ok(featuredProjects(published).includes(project));
+  assert.ok(filterProjects(published, 'personal', 'nextjs').includes(project));
+  assert.ok(!filterProjects(published, 'academic', 'nextjs').includes(project));
+  assert.ok(projectParams(published).some(({ slug }) => slug === project.slug));
+});

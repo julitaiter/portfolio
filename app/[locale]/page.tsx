@@ -1,11 +1,12 @@
-import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import Link from 'next/link';
+import { DestinationLink } from '@/components/destination-link';
 import { Tags } from '@/components/ui';
 import { ProjectCard } from '@/components/project-card';
 import { education, experience, profile, skills, technologyLabel, translations } from '@/lib/content';
 import { requireLocale, type LocalizedParams } from '@/lib/i18n';
 import { projectPath } from '@/lib/project-rules';
+import { profileLinks } from '@/lib/profile-links';
 import { featured, projectCardData } from '@/lib/projects';
 import { localizedMetadata } from '@/lib/seo';
 
@@ -19,8 +20,7 @@ export default async function Home({ params }: LocalizedParams) {
   const t = translations[locale];
   const format = new Intl.DateTimeFormat(locale === 'es' ? 'es-AR' : 'en', { year: 'numeric', month: 'short', timeZone: 'UTC' });
   const date = (value: string) => <time dateTime={value}>{value.length === 4 ? value : format.format(new Date(`${value}-01T00:00:00Z`))}</time>;
-  const { github, linkedin, email } = profile.links;
-  const cv = profile.cv?.[locale];
+  const links = profileLinks(profile, locale, t, join(process.cwd(), 'public'));
 
   return (
     <main id="main" tabIndex={-1} className="shell page">
@@ -31,12 +31,13 @@ export default async function Home({ params }: LocalizedParams) {
           <p className="mt-3 font-medium text-accent">{profile.focus[locale]}</p>
           <p className="mt-4 max-w-readable text-muted">{profile.summary[locale]}</p>
           <p className="meta mt-4">{profile.location[locale]}</p>
-          <div className="mt-4 flex flex-wrap gap-2">
-            {github && <a className="button" href={github}>GitHub</a>}
-            {linkedin && <a className="button" href={linkedin}>LinkedIn</a>}
-            {email && <a className="button" href={`mailto:${email}`}>{t.email}</a>}
-            {cv && existsSync(join(process.cwd(), 'public', cv.slice(1))) && <a className="button" href={cv} download>{t.cv}</a>}
-          </div>
+          {links.length > 0 && (
+            <div className="mt-4 flex flex-wrap gap-2">
+              {links.map(({ href, label, download }) => (
+                <DestinationLink className="button" key={label} href={href} download={download} newTabLabel={t.newTab}>{label}</DestinationLink>
+              ))}
+            </div>
+          )}
         </div>
         <div className="min-w-0 space-y-10 sm:space-y-12">
           <section aria-labelledby="experience">

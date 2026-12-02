@@ -18,7 +18,10 @@ export const profileSchema = z.strictObject({
   location: translated(text),
   summary: translated(text),
   links: z.strictObject({ github: https.optional(), linkedin: https.optional(), email: z.email().optional() }),
-  cv: translated(z.string().regex(/^\/cv\/[a-z0-9-]+\.pdf$/).optional()).optional(),
+  cv: z.strictObject({
+    es: z.string().regex(/^\/cv\/[a-z0-9-]+-es\.pdf$/).optional(),
+    en: z.string().regex(/^\/cv\/[a-z0-9-]+-en\.pdf$/).optional(),
+  }).optional(),
 });
 
 export const experienceSchema = z.array(z.strictObject({
@@ -104,7 +107,7 @@ export function projectsSchema(technologyIds: ReadonlySet<string>) {
 export const translationsSchema = z.strictObject({
   home: text, projects: text, language: text, languageName: text, navigation: text, skip: text,
   experience: text, featured: text, viewAll: text, skills: text, education: text, languages: text,
-  current: text, email: text, cv: text, catalogIntro: text, type: text, technology: text,
+  current: text, email: text, newTab: text, cv: text, catalogIntro: text, type: text, technology: text,
   allTypes: text, allTechnologies: text, reset: text, emptyCatalog: text, noMatches: text,
   count: text, back: text, overview: text, audience: text, highlights: text, stack: text,
   architecture: text, challenges: text, results: text, limitations: text, links: text,
