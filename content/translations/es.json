@@ -1,0 +1,59 @@
+{
+  "home": "Inicio",
+  "projects": "Proyectos",
+  "language": "Idioma",
+  "navigation": "Navegación principal",
+  "skip": "Ir al contenido",
+  "experience": "Experiencia",
+  "featured": "Proyectos destacados",
+  "viewAll": "Ver todos los proyectos",
+  "skills": "Habilidades",
+  "education": "Formación",
+  "languages": "Idiomas",
+  "current": "actualidad",
+  "email": "Correo",
+  "cv": "Descargar CV",
+  "catalogIntro": "Explorá los proyectos por tipo y tecnología.",
+  "type": "Tipo",
+  "technology": "Tecnología",
+  "allTypes": "Todos los tipos",
+  "allTechnologies": "Todas las tecnologías",
+  "reset": "Limpiar filtros",
+  "emptyCatalog": "Todavía no hay proyectos publicados.",
+  "noMatches": "No hay coincidencias. Probá cambiar o limpiar los filtros.",
+  "count": "Proyectos encontrados",
+  "back": "Volver a proyectos",
+  "overview": "Descripción",
+  "audience": "Público destinatario",
+  "highlights": "Funcionalidades",
+  "stack": "Stack técnico",
+  "architecture": "Arquitectura",
+  "challenges": "Desafíos técnicos",
+  "results": "Resultados",
+  "limitations": "Alcance y límites",
+  "links": "Enlaces",
+  "types": {
+    "professional": "Profesional",
+    "personal": "Personal",
+    "academic": "Académico"
+  },
+  "statuses": {
+    "in-development": "En desarrollo",
+    "mvp": "MVP",
+    "active": "Activo",
+    "completed": "Finalizado",
+    "unknown": "Sin confirmar"
+  },
+  "layers": {
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "data": "Datos",
+    "integrations": "Integraciones",
+    "infrastructure": "Infraestructura"
+  },
+  "linkLabels": {
+    "repository": "Repositorio",
+    "demo": "Demo",
+    "documentation": "Documentación"
+  }
+}

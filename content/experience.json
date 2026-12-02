@@ -1,0 +1,40 @@
+[
+  {
+    "company": "GEMA Familia Empresarial",
+    "role": {
+      "es": "Full Stack Developer",
+      "en": "Full Stack Developer"
+    },
+    "start": "2023-05",
+    "summary": {
+      "es": "Desarrollo de aplicaciones internas con Python y Django, APIs REST, reglas de negocio, automatizaciones e integraciones con Microsoft 365. Despliegue en Linux con Docker.",
+      "en": "Development of internal applications with Python and Django, REST APIs, business rules, automation, and Microsoft 365 integrations. Deployment on Linux with Docker."
+    },
+    "technologies": [
+      "python",
+      "django",
+      "drf",
+      "rest",
+      "docker",
+      "linux",
+      "ms-graph"
+    ]
+  },
+  {
+    "company": "Sweet",
+    "role": {
+      "es": "C# Developer",
+      "en": "C# Developer"
+    },
+    "start": "2022-10",
+    "end": "2023-04",
+    "summary": {
+      "es": "Desarrollo y mantenimiento de aplicaciones internas en C# conectadas a SQL Server.",
+      "en": "Development and maintenance of internal C# applications backed by SQL Server."
+    },
+    "technologies": [
+      "csharp",
+      "sql-server"
+    ]
+  }
+]

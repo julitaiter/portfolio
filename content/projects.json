@@ -1,0 +1,81 @@
+[
+  {
+    "id": "fulbacho",
+    "slug": "fulbacho",
+    "type": "personal",
+    "status": "unknown",
+    "published": true,
+    "featured": true,
+    "featuredOrder": 4,
+    "catalogOrder": 4,
+    "categories": ["fullstack"],
+    "technologies": ["django", "fastapi", "postgresql"],
+    "disclosure": "public",
+    "links": { "repository": "https://github.com/julitaiter/fulbacho" },
+    "content": {
+      "es": {
+        "name": "Fulbacho v2",
+        "subtitle": "Registro de partidos de fútbol entre amigos",
+        "summary": "Aplicación web para registrar partidos, organizar grupos y consultar estadísticas de fútbol entre amigos.",
+        "description": "Organiza el historial de partidos y goles por grupo, con participantes habituales y ocasionales.",
+        "challenges": ["Separar cuentas, jugadores habituales y participantes ocasionales para conservar su historial."]
+      },
+      "en": {
+        "name": "Fulbacho v2",
+        "subtitle": "Match tracking for football among friends",
+        "summary": "Web app for recording matches, organizing groups, and viewing stats for football among friends.",
+        "description": "Keeps match and goal history by group, with support for regular and occasional players.",
+        "challenges": ["Model accounts, regular players, and occasional players separately to preserve their history."]
+      }
+    }
+  },
+  {
+    "id": "patitas-vet",
+    "slug": "patitas-vet",
+    "type": "academic",
+    "status": "unknown",
+    "published": true,
+    "featured": false,
+    "catalogOrder": 7,
+    "categories": [
+      "fullstack"
+    ],
+    "technologies": [
+      "django"
+    ],
+    "disclosure": "public",
+    "links": { "repository": "https://github.com/julitaiter/Patitas-Vet" },
+    "content": {
+      "es": {
+        "name": "Patitas-Vet",
+        "subtitle": "Catálogo, turnos y compras para una veterinaria",
+        "summary": "Aplicación Django que reúne el catálogo, la gestión de turnos y el flujo de compras de una veterinaria.",
+        "description": "La aplicación centraliza la consulta de productos y servicios, la reserva de turnos y la compra desde un carrito.",
+        "highlights": [
+          "Catálogo de productos y servicios",
+          "Reserva de turnos",
+          "Carrito y flujo de compra"
+        ],
+        "challenges": [
+          "Validar disponibilidad de salas para los turnos.",
+          "Comprobar existencias al confirmar una compra."
+        ]
+      },
+      "en": {
+        "name": "Patitas-Vet",
+        "subtitle": "Catalog, appointments, and shopping for a veterinary clinic",
+        "summary": "A Django application that brings together a veterinary clinic’s catalog, appointment scheduling, and shopping flow.",
+        "description": "The application lets users browse products and services, book appointments, and make purchases through a shopping cart.",
+        "highlights": [
+          "Product and service catalog",
+          "Appointment scheduling",
+          "Shopping cart and checkout"
+        ],
+        "challenges": [
+          "Validate room availability for appointments.",
+          "Check inventory when a purchase is confirmed."
+        ]
+      }
+    }
+  }
+]

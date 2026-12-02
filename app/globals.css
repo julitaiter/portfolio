@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #e9eff8;
+  --color-muted: #aab8ca;
+  --color-surface: #151e2c;
+  --color-canvas: #0e1521;
+  --color-line: #35445a;
+  --color-accent: #83dccd;
+}
+
+@layer base {
+  html { color-scheme: dark; }
+  body { @apply bg-canvas text-ink leading-relaxed; }
+  :focus-visible { @apply outline-2 outline-offset-4 outline-accent; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .page { @apply min-h-[75vh] pb-16 pt-5 sm:pb-24; }
+  .brand { @apply inline-flex min-h-11 items-center font-semibold hover:text-accent; }
+  .nav-link { @apply inline-flex min-h-11 items-center text-sm font-medium text-muted hover:text-ink; }
+  .skip-link { @apply pointer-events-none fixed left-4 top-4 z-10 -translate-y-24 rounded-md bg-accent px-4 py-2 font-semibold text-canvas focus:pointer-events-auto focus:translate-y-0; }
+  .hero-title { @apply text-4xl font-semibold leading-tight tracking-tight sm:text-5xl; }
+  .section-title { @apply border-b border-line pb-2 text-xl font-semibold tracking-tight; }
+  .panel { @apply rounded-xl border border-line bg-surface p-5; }
+  .tag { @apply rounded-md border border-line px-2 py-0.5 text-sm text-muted; }
+  .button { @apply inline-flex min-h-11 cursor-pointer items-center rounded-md border border-line px-3 py-2 text-sm font-semibold hover:border-accent hover:text-accent; }
+  .language { @apply inline-flex min-h-11 items-center rounded-md px-3 py-2 text-sm font-medium text-muted; }
+  .language[href]:hover { @apply text-accent; }
+  .language.current { @apply bg-surface text-ink; }
+  .text-link { @apply text-accent underline decoration-accent/45 underline-offset-4 hover:decoration-accent; }
+  .filter-label { @apply grid min-w-0 flex-1 basis-48 gap-1 text-sm font-medium; }
+  select { @apply min-h-11 w-full cursor-pointer rounded-md border border-line bg-canvas px-3 py-2 text-base; }
+}

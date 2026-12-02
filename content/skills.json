@@ -1,0 +1,68 @@
+[
+  {
+    "title": {
+      "es": "Backend",
+      "en": "Backend"
+    },
+    "items": {
+      "python": "Python",
+      "django": "Django",
+      "fastapi": "FastAPI",
+      "drf": "Django REST Framework",
+      "csharp": "C# / .NET"
+    }
+  },
+  {
+    "title": {
+      "es": "Frontend",
+      "en": "Frontend"
+    },
+    "items": {
+      "javascript": "JavaScript",
+      "typescript": "TypeScript",
+      "react": "React",
+      "nextjs": "Next.js",
+      "html": "HTML",
+      "css": "CSS"
+    }
+  },
+  {
+    "title": {
+      "es": "Datos",
+      "en": "Data"
+    },
+    "items": {
+      "sql": "SQL",
+      "postgresql": "PostgreSQL",
+      "mysql": "MySQL",
+      "sql-server": "SQL Server"
+    }
+  },
+  {
+    "title": {
+      "es": "Integraciones y automatización",
+      "en": "Integrations and automation"
+    },
+    "items": {
+      "rest": "REST APIs",
+      "selenium": "Selenium",
+      "ms-graph": "Microsoft Graph",
+      "ms-entra": "Microsoft Entra ID",
+      "openai": "OpenAI API",
+      "mcp": "MCP"
+    }
+  },
+  {
+    "title": {
+      "es": "Infraestructura",
+      "en": "Infrastructure"
+    },
+    "items": {
+      "git": "Git",
+      "docker": "Docker Compose",
+      "linux": "Linux",
+      "nginx": "Nginx",
+      "gunicorn": "Gunicorn"
+    }
+  }
+]

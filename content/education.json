@@ -1,0 +1,30 @@
+{
+  "studies": [
+    {
+      "institution": "UTN.BA",
+      "title": {
+        "es": "Diplomatura Django Framework",
+        "en": "Django Framework Diploma"
+      },
+      "date": "2026"
+    },
+    {
+      "institution": "Instituto ORT",
+      "title": {
+        "es": "Analista en Sistemas",
+        "en": "Systems Analyst"
+      },
+      "date": "2025-07"
+    }
+  ],
+  "languages": [
+    {
+      "es": "Inglés B2",
+      "en": "English B2"
+    },
+    {
+      "es": "Hebreo intermedio",
+      "en": "Intermediate Hebrew"
+    }
+  ]
+}
