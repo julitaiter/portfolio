@@ -1,8 +1,8 @@
-import Link from 'next/link';
+import { SiteNavigation } from '@/components/site-navigation';
 import { profile, translations } from '@/lib/content';
 import { locales } from '@/lib/schemas';
 import { requireLocale, type LocalizedParams } from '@/lib/i18n';
-import { projectPath } from '@/lib/project-rules';
+import { projects } from '@/lib/projects';
 import { siteUrl } from '@/lib/seo';
 import '../globals.css';
 
@@ -21,12 +21,13 @@ export default async function Layout({ children, params }: LocalizedParams & { c
     <html lang={locale}>
       <body>
         <a className="skip-link" href="#main">{t.skip}</a>
-        <header className="border-b border-line">
-          <nav aria-label={t.navigation} className="shell flex flex-wrap items-center justify-between gap-x-5 py-2">
-            <Link className="brand" href={`/${locale}`}>{profile.name}</Link>
-            <Link className="nav-link" href={projectPath(locale)}>{t.projects}</Link>
-          </nav>
-        </header>
+        <SiteNavigation
+          locale={locale}
+          name={profile.name}
+          labels={{ navigation: t.navigation, projects: t.projects, language: t.language }}
+          languageNames={{ es: translations.es.languageName, en: translations.en.languageName }}
+          projectSlugs={projects.map(({ slug }) => slug)}
+        />
         {children}
         <footer className="shell border-t border-line py-6 text-sm text-muted">{profile.name}</footer>
       </body>

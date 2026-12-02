@@ -15,6 +15,7 @@ export const profileSchema = z.strictObject({
   name: text,
   role: translated(text),
   focus: translated(text),
+  location: translated(text),
   summary: translated(text),
   links: z.strictObject({ github: https.optional(), linkedin: https.optional(), email: z.email().optional() }),
   cv: translated(z.string().regex(/^\/cv\/[a-z0-9-]+\.pdf$/).optional()).optional(),
@@ -101,7 +102,7 @@ export function projectsSchema(technologyIds: ReadonlySet<string>) {
 }
 
 export const translationsSchema = z.strictObject({
-  home: text, projects: text, language: text, navigation: text, skip: text,
+  home: text, projects: text, language: text, languageName: text, navigation: text, skip: text,
   experience: text, featured: text, viewAll: text, skills: text, education: text, languages: text,
   current: text, email: text, cv: text, catalogIntro: text, type: text, technology: text,
   allTypes: text, allTechnologies: text, reset: text, emptyCatalog: text, noMatches: text,

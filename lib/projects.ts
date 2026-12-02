@@ -14,7 +14,7 @@ export function getProject(slug: string) {
 
 export function projectCardData(project: Project, locale: Locale) {
   const { slug, type, status, technologies } = project;
-  const { name, summary } = project.content[locale];
-  return { slug, type, status, technologies, name, summary, labels: technologies.map(technologyLabel) };
+  const { name, subtitle, summary } = project.content[locale];
+  return { slug, type, status, technologies, name, subtitle, summary, labels: technologies.map(technologyLabel) };
 }
 export type CardProject = ReturnType<typeof projectCardData>;

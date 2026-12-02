@@ -1,5 +1,4 @@
 import { ProjectFilters } from '@/components/project-filters';
-import { LanguageSwitcher } from '@/components/ui';
 import { profile, translations } from '@/lib/content';
 import { requireLocale, type LocalizedParams } from '@/lib/i18n';
 import { projectCardData, projects } from '@/lib/projects';
@@ -16,9 +15,8 @@ export default async function Catalog({ params }: LocalizedParams) {
   const t = translations[locale];
   return (
     <main id="main" tabIndex={-1} className="shell page">
-      <LanguageSwitcher locale={locale} suffix="/projects" label={t.language} />
       <h1 className="hero-title">{t.projects}</h1>
-      <p className="mb-8 mt-4 text-muted">{t.catalogIntro}</p>
+      <p className="mb-7 mt-3 max-w-readable text-muted">{t.catalogIntro}</p>
       <ProjectFilters projects={projects.map((project) => projectCardData(project, locale))} locale={locale} t={t} />
     </main>
   );

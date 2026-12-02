@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { LanguageSwitcher, Tags } from '@/components/ui';
+import { Tags } from '@/components/ui';
 import { profile, technologyLabel, translations } from '@/lib/content';
 import { requireLocale } from '@/lib/i18n';
 import { projectParams, projectPath } from '@/lib/project-rules';
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props) {
 }
 
 export default async function ProjectDetail({ params }: Props) {
-  const { locale, project, copy, t, suffix } = await projectPageData(params);
+  const { locale, project, copy, t } = await projectPageData(params);
   const sections = [
     [t.overview, copy.description], [t.audience, copy.audience], [t.highlights, copy.highlights],
     [t.architecture, copy.architecture], [t.challenges, copy.challenges], [t.results, copy.results],
@@ -42,21 +42,20 @@ export default async function ProjectDetail({ params }: Props) {
 
   return (
     <main id="main" tabIndex={-1} className="shell page">
-      <LanguageSwitcher locale={locale} suffix={suffix} label={t.language} />
       <article className="mx-auto max-w-3xl space-y-8">
         <header>
           <Link className="text-link mb-6 inline-block" href={projectPath(locale)}>{t.back}</Link>
           <p className="mb-2 text-sm text-accent">{t.types[project.type]}{project.status !== 'unknown' && ` · ${t.statuses[project.status]}`}</p>
           <h1 className="hero-title">{copy.name}</h1>
-          <p className="mt-4 text-xl text-muted">{copy.subtitle}</p>
+          <p className="mt-3 max-w-readable text-lg text-muted">{copy.subtitle}</p>
         </header>
         {sections.map(([label, value]) => {
           if (!value?.length) return null;
           return (
             <section key={label}>
               <h2 className="section-title mb-3">{label}</h2>
-              {typeof value === 'string' ? <p className="text-muted">{value}</p> :
-                <ul className="list-disc space-y-2 pl-5 text-muted">{value.map((item, index) => <li key={index}>{item}</li>)}</ul>}
+              {typeof value === 'string' ? <p className="max-w-readable text-muted">{value}</p> :
+                <ul className="max-w-readable list-disc space-y-2 pl-5 text-muted">{value.map((item, index) => <li key={index}>{item}</li>)}</ul>}
             </section>
           );
         })}

@@ -5,12 +5,16 @@
     "en": "Full Stack Developer"
   },
   "focus": {
-    "es": "Python · Django · APIs · Integraciones · Automatización",
-    "en": "Python · Django · APIs · Integrations · Automation"
+    "es": "Backend con Python y Django",
+    "en": "Backend development with Python and Django"
+  },
+  "location": {
+    "es": "Buenos Aires, Argentina",
+    "en": "Buenos Aires, Argentina"
   },
   "summary": {
-    "es": "Desarrollo aplicaciones web y sistemas de negocio, con foco en backend Python, APIs e integraciones. Trabajo en automatización de procesos y en el desarrollo de interfaces para aplicaciones internas.",
-    "en": "I build web applications and business systems, focusing on Python backends, APIs, and integrations. My work includes process automation and interfaces for internal applications."
+    "es": "Desarrollo aplicaciones web para procesos de negocio. Mi trabajo abarca APIs REST, integraciones, automatización e interfaces para herramientas internas.",
+    "en": "I build web applications for business workflows, including REST APIs, integrations, automation, and interfaces for internal tools."
   },
   "links": {
     "github": "https://github.com/julitaiter"

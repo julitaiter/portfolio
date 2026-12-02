@@ -7,14 +7,15 @@
     },
     "start": "2023-05",
     "summary": {
-      "es": "Desarrollo de aplicaciones internas con Python y Django, APIs REST, reglas de negocio, automatizaciones e integraciones con Microsoft 365. Despliegue en Linux con Docker.",
-      "en": "Development of internal applications with Python and Django, REST APIs, business rules, automation, and Microsoft 365 integrations. Deployment on Linux with Docker."
+      "es": "Desarrollo aplicaciones internas con Python y Django. Implemento reglas de negocio, APIs REST con DRF, automatizaciones e integraciones con Microsoft 365. Trabajo con SQL y despliego servicios en Linux con Docker.",
+      "en": "I build internal applications with Python and Django, implementing business rules, REST APIs with DRF, automation, and Microsoft 365 integrations. I work with SQL and deploy services on Linux with Docker."
     },
     "technologies": [
       "python",
       "django",
       "drf",
       "rest",
+      "sql",
       "docker",
       "linux",
       "ms-graph"

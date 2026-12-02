@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import Link from 'next/link';
-import { LanguageSwitcher, Tags } from '@/components/ui';
+import { Tags } from '@/components/ui';
 import { ProjectCard } from '@/components/project-card';
 import { education, experience, profile, skills, technologyLabel, translations } from '@/lib/content';
 import { requireLocale, type LocalizedParams } from '@/lib/i18n';
@@ -24,31 +24,31 @@ export default async function Home({ params }: LocalizedParams) {
 
   return (
     <main id="main" tabIndex={-1} className="shell page">
-      <LanguageSwitcher locale={locale} label={t.language} />
-      <div className="grid gap-12 lg:grid-cols-[19rem_minmax(0,1fr)] lg:gap-20">
-        <aside className="self-start lg:sticky lg:top-10">
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,19rem)_minmax(0,1fr)] lg:gap-14 xl:gap-20">
+        <div className="self-start border-b border-line pb-8 lg:sticky lg:top-10 lg:border-b-0 lg:pb-0">
           <h1 className="hero-title">{profile.name}</h1>
-          <p className="mt-3 text-xl font-medium">{profile.role[locale]}</p>
-          <p className="mt-4 text-sm font-semibold text-accent">{profile.focus[locale]}</p>
-          <p className="mt-5 text-muted">{profile.summary[locale]}</p>
-          <div className="mt-6 flex flex-wrap gap-2">
+          <p className="mt-2 text-xl font-medium">{profile.role[locale]}</p>
+          <p className="mt-3 font-medium text-accent">{profile.focus[locale]}</p>
+          <p className="mt-4 max-w-readable text-muted">{profile.summary[locale]}</p>
+          <p className="meta mt-4">{profile.location[locale]}</p>
+          <div className="mt-4 flex flex-wrap gap-2">
             {github && <a className="button" href={github}>GitHub</a>}
             {linkedin && <a className="button" href={linkedin}>LinkedIn</a>}
             {email && <a className="button" href={`mailto:${email}`}>{t.email}</a>}
             {cv && existsSync(join(process.cwd(), 'public', cv.slice(1))) && <a className="button" href={cv} download>{t.cv}</a>}
           </div>
-        </aside>
-        <div className="space-y-12">
+        </div>
+        <div className="min-w-0 space-y-10 sm:space-y-12">
           <section aria-labelledby="experience">
             <h2 className="section-title" id="experience">{t.experience}</h2>
             <ol className="divide-y divide-line">
               {experience.map((job) => (
-                <li key={`${job.company}-${job.start}`} className="grid gap-2 py-5 sm:grid-cols-[10rem_minmax(0,1fr)]">
-                  <p className="pt-1 text-sm text-muted">{date(job.start)} – {job.end ? date(job.end) : t.current}</p>
+                <li key={`${job.company}-${job.start}`} className="grid gap-2 py-5 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-5">
+                  <p className="meta sm:pt-1">{date(job.start)} – {job.end ? date(job.end) : t.current}</p>
                   <div className="space-y-2">
                     <h3 className="text-lg font-semibold">{job.role[locale]}</h3>
                     <p className="text-sm font-medium text-accent">{job.company}</p>
-                    <p className="text-muted">{job.summary[locale]}</p>
+                    <p className="max-w-readable text-muted">{job.summary[locale]}</p>
                     <Tags items={job.technologies.map(technologyLabel)} />
                   </div>
                 </li>

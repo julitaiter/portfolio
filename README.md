@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Abrí `http://localhost:3000`. La raíz redirige a `/es`. El selector de idioma conserva el catálogo o la ficha que estás leyendo.
+Abrí `http://localhost:3000`. La raíz redirige a `/es`. El selector de idioma del encabezado conserva la portada, el catálogo o la ficha equivalente. Los proyectos publicables cuentan con ambos idiomas por validación. Si falta una ficha equivalente, el selector apunta al catálogo del otro idioma en las páginas donde se renderiza el encabezado.
 
 | Comando | Qué comprueba o ejecuta |
 | --- | --- |
@@ -42,4 +42,9 @@ Español es el idioma predeterminado. Las rutas usan el segmento estable `projec
 
 Los comandos de desarrollo y build usan Webpack porque Turbopack falló al cargar una dependencia ESM de Tailwind en Windows.
 
-Quedan pendientes la revisión editorial y las autorizaciones de las demás fichas, la confirmación del estado y las demos, el correo público, LinkedIn, los CV en ambos idiomas y el despliegue.
+## Pendientes editoriales
+
+- Confirmar el correo público, la URL de LinkedIn y los PDF del CV en ambos idiomas.
+- Revisar el estado y las demos de Fulbacho v2 y Patitas-Vet. El catálogo enlaza a sus repositorios públicos.
+- Confirmar el alcance publicable de Bondiala y de los demás proyectos personales. Los sistemas de trabajo requieren autorización explícita antes de incorporar sus fichas. Los borradores privados se mantienen fuera de los datos del sitio.
+- Preparar el despliegue en una iteración posterior.
