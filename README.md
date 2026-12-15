@@ -49,7 +49,7 @@ GitHub, LinkedIn y el correo público están configurados en `content/profile.js
 
 Los enlaces web externos de contacto y de proyectos abren en una pestaña nueva y lo anuncian a lectores de pantalla. El correo usa `mailto:`. La navegación interna y las descargas del CV conservan su comportamiento habitual.
 
-Faltan los dos PDF autorizados. Incorporalos con estas rutas y activá cada idioma por separado.
+Los dos PDF del CV están disponibles en las portadas de sus respectivos idiomas.
 
 | Idioma | Archivo en el repositorio | Campo y destino público |
 | --- | --- | --- |
