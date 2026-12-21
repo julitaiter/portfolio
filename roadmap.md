@@ -1,6 +1,7 @@
 # Roadmap — Portfolio de Julián Taiter
 
-**Sitio previsto:** [juliantaiter.dev.ar](https://juliantaiter.dev.ar)  
+**Sitio publicado:** [juliantaiter.dev.ar](https://juliantaiter.dev.ar)  
+**Despliegue en Vercel:** [portfolio-pearl-eta-52.vercel.app](https://portfolio-pearl-eta-52.vercel.app)  
 **Repositorio:** [julitaiter/portfolio](https://github.com/julitaiter/portfolio)  
 **Última actualización:** 2026-12-21
 
@@ -8,7 +9,7 @@
 
 Construir y mantener un portfolio profesional bilingüe que presente experiencia, proyectos y capacidades técnicas a partir de resultados y problemas resueltos, con contenido administrado mediante JSON y validado con Zod.
 
-> **Convención:** las versiones `v0.x` organizan retrospectivamente iteraciones de desarrollo; no implican que existan tags publicados. Las versiones `v1.x` son propuestas de alcance, sujetas a revisión. El estado de despliegue debe confirmarse antes de marcar `v1.0.0` como completada.
+> **Convención:** las versiones `v0.x` organizan retrospectivamente iteraciones de desarrollo; no implican que existan tags publicados. Las versiones futuras son propuestas de alcance, sujetas a revisión. La primera publicación está confirmada; el cierre técnico y el tag de `v1.0.0` permanecen pendientes de verificación.
 
 ## Estado general
 
@@ -18,7 +19,7 @@ Construir y mantener un portfolio profesional bilingüe que presente experiencia
 | `v0.2.0` | Diseño, navegación y accesibilidad | Completada localmente |
 | `v0.3.0` | Perfil, contactos y Bondiala | Completada localmente |
 | `v0.4.0` | CV descargables ES/EN | Completada localmente |
-| `v1.0.0` | Primera publicación y dominio | Pendiente de confirmación |
+| `v1.0.0` | Primera publicación, dominio e identidad visual | Publicada (cierre pendiente) |
 | `v1.1.0` | Contenido orientado a resultados | Planificada |
 | `v1.2.0` | Asistente basado en FAQ | Backlog |
 | `v1.3.0` | Asistente híbrido con IA | Backlog |
@@ -56,23 +57,33 @@ Construir y mantener un portfolio profesional bilingüe que presente experiencia
 - [x] Vincular cada idioma con su documento correspondiente.
 - [x] Verificar integridad, descarga y disponibilidad HTTP de ambos archivos.
 
-## Próximas versiones
-
 ### v1.0.0 — Primera publicación
 
 **Objetivo:** publicar una versión estable y verificable del portfolio.
 
-- [ ] Revisar el estado de GitHub y confirmar que los cambios estén sincronizados.
-- [ ] Incorporar un favicon propio y verificar su visualización.
-- [ ] Desplegar en Vercel con la configuración existente de Next.js y Node.js 22.x.
-- [ ] Comprobar `/es`, `/en`, catálogo, fichas, filtros, contactos y CV en la URL de Vercel.
-- [ ] Configurar `juliantaiter.dev.ar` desde dev.ar con el CNAME exacto indicado por Vercel.
-- [ ] Completar la verificación de dominio si se solicita y comprobar HTTPS.
+**Publicación inicial:** 21/12/2026.
+
+- [x] Desplegar en Vercel desde el repositorio de GitHub.
+- [x] Configurar `juliantaiter.dev.ar` en dev.ar mediante el CNAME indicado por Vercel.
+- [x] Completar la verificación de dominio mediante TXT temporal.
+- [x] Comprobar acceso público por HTTPS y redirección de la raíz a `/es`.
+- [x] Verificar en producción la portada en español, experiencia, formación, habilidades, proyectos destacados, enlaces de contacto, selector de idioma y presencia del enlace al CV.
+- [x] Crear e incorporar los iconos propios con iniciales JT, fondo oscuro y acento turquesa: `app/favicon.ico`, `app/icon.svg` y `app/apple-icon.png` (commit confirmado).
+- [x] Verificar localmente lint, typecheck, tests, build, rutas y exclusión de borradores antes del despliegue inicial.
+
+**Pendientes de cierre:**
+
+- [ ] Confirmar que el commit de los iconos esté desplegado y verificar el favicon en producción.
+- [ ] Comprobar `/en`, catálogo, fichas, filtros, cambio de idioma, enlaces y descarga de ambos CV en producción.
 - [ ] Verificar sitemap, canónicas, `hreflang`, accesibilidad básica y responsive en producción.
-- [ ] Confirmar que los proyectos internos no autorizados no se exponen en rutas ni archivos públicos.
-- [ ] Crear el tag `v1.0.0` únicamente después de confirmar la publicación.
+- [ ] Confirmar en producción que los proyectos internos no autorizados siguen excluidos.
+- [ ] Crear el tag `v1.0.0` y, opcionalmente, una release en GitHub al cerrar las verificaciones.
 
 **Alcance público inicial:** Bondiala, Fulbacho v2 y Patitas-Vet, además de perfil, experiencia, formación, contactos y CV bilingües.
+
+**Mantenimiento del dominio:** conservar el CNAME configurado y confirmar el espacio de dev.ar por correo cada tres meses. El TXT de verificación es temporal; no corresponde mantenerlo manualmente.
+
+## Próximas versiones
 
 ### v1.1.0 — Contenido orientado a resultados
 
