@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>JT — Julián Taiter</title>
+  <rect width="64" height="64" rx="12" fill="#111827"/>
+  <path fill="#5eead4" transform="translate(10.62483 44.59285) scale(0.01720335 -0.01720335)" d="M109 74V416Q195 328 292.5 282.0Q390 236 489 236Q605 236 659.0 294.0Q713 352 713 479V1233H352V1493H1008V479Q1008 206 893.5 88.5Q779 -29 516 -29Q421 -29 317.5 -3.0Q214 23 109 74ZM1997 0H1702V1235H1323V1493H2376V1235H1997Z"/>
+</svg>
