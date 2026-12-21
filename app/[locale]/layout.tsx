@@ -1,3 +1,5 @@
+import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { SiteNavigation } from '@/components/site-navigation';
 import { profile, translations } from '@/lib/content';
 import { locales } from '@/lib/schemas';
@@ -30,6 +32,8 @@ export default async function Layout({ children, params }: LocalizedParams & { c
         />
         {children}
         <footer className="shell border-t border-line py-6 text-sm text-muted">{profile.name}</footer>
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );

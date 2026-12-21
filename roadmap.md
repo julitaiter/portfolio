@@ -20,6 +20,7 @@ Construir y mantener un portfolio profesional bilingüe que presente experiencia
 | `v0.3.0` | Perfil, contactos y Bondiala | Completada localmente |
 | `v0.4.0` | CV descargables ES/EN | Completada localmente |
 | `v1.0.0` | Primera publicación, dominio e identidad visual | Publicada y cerrada |
+| `v1.0.1` | Analítica y monitorización de rendimiento | Implementada localmente |
 | `v1.1.0` | Contenido orientado a resultados | Planificada |
 | `v1.2.0` | Asistente basado en FAQ | Backlog |
 | `v1.3.0` | Asistente híbrido con IA | Backlog |
@@ -86,6 +87,14 @@ Construir y mantener un portfolio profesional bilingüe que presente experiencia
 **Alcance público inicial:** Bondiala, Fulbacho v2 y Patitas-Vet, además de perfil, experiencia, formación, contactos y CV bilingües.
 
 **Mantenimiento del dominio:** conservar el CNAME configurado y confirmar el espacio de dev.ar por correo cada tres meses. El TXT de verificación es temporal; no corresponde mantenerlo manualmente.
+
+### v1.0.1 — Analítica y monitorización de rendimiento
+
+- [x] Integrar Vercel Web Analytics para medir visitas y páginas vistas.
+- [x] Integrar Vercel Speed Insights para medir el rendimiento de las visitas reales.
+- [x] Montar ambos componentes en el layout raíz compartido por español e inglés.
+- [ ] Habilitar Web Analytics en el proyecto de Vercel antes del próximo despliegue.
+- [ ] Comprobar después del despliegue que el panel de Analytics reciba visitas y que Speed Insights reciba métricas de rendimiento.
 
 ## Próximas versiones
 
