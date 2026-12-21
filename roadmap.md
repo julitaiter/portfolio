@@ -9,7 +9,7 @@
 
 Construir y mantener un portfolio profesional bilingüe que presente experiencia, proyectos y capacidades técnicas a partir de resultados y problemas resueltos, con contenido administrado mediante JSON y validado con Zod.
 
-> **Convención:** las versiones `v0.x` organizan retrospectivamente iteraciones de desarrollo; no implican que existan tags publicados. Las versiones futuras son propuestas de alcance, sujetas a revisión. La primera publicación está confirmada; el cierre técnico y el tag de `v1.0.0` permanecen pendientes de verificación.
+> **Convención:** las versiones `v0.x` organizan retrospectivamente iteraciones de desarrollo; no implican que existan tags publicados. Las versiones futuras son propuestas de alcance, sujetas a revisión. La versión `v1.0.0` fue publicada y cuenta con tag y release en GitHub. Las verificaciones de producción aún no confirmadas se registran como seguimiento pospublicación.
 
 ## Estado general
 
@@ -19,7 +19,7 @@ Construir y mantener un portfolio profesional bilingüe que presente experiencia
 | `v0.2.0` | Diseño, navegación y accesibilidad | Completada localmente |
 | `v0.3.0` | Perfil, contactos y Bondiala | Completada localmente |
 | `v0.4.0` | CV descargables ES/EN | Completada localmente |
-| `v1.0.0` | Primera publicación, dominio e identidad visual | Publicada (cierre pendiente) |
+| `v1.0.0` | Primera publicación, dominio e identidad visual | Publicada y cerrada |
 | `v1.1.0` | Contenido orientado a resultados | Planificada |
 | `v1.2.0` | Asistente basado en FAQ | Backlog |
 | `v1.3.0` | Asistente híbrido con IA | Backlog |
@@ -61,7 +61,10 @@ Construir y mantener un portfolio profesional bilingüe que presente experiencia
 
 **Objetivo:** publicar una versión estable y verificable del portfolio.
 
-**Publicación inicial:** 21/12/2026.
+**Publicación y cierre de la release:** 21/12/2026.  
+**Tag:** `v1.0.0`  
+**Commit de referencia:** `ea13fbf`  
+**Release:** [v1.0.0 — Primera publicación](https://github.com/julitaiter/portfolio/releases/tag/v1.0.0).
 
 - [x] Desplegar en Vercel desde el repositorio de GitHub.
 - [x] Configurar `juliantaiter.dev.ar` en dev.ar mediante el CNAME indicado por Vercel.
@@ -71,13 +74,14 @@ Construir y mantener un portfolio profesional bilingüe que presente experiencia
 - [x] Crear e incorporar los iconos propios con iniciales JT, fondo oscuro y acento turquesa: `app/favicon.ico`, `app/icon.svg` y `app/apple-icon.png` (commit confirmado).
 - [x] Verificar localmente lint, typecheck, tests, build, rutas y exclusión de borradores antes del despliegue inicial.
 
-**Pendientes de cierre:**
+- [x] Crear el tag `v1.0.0` y publicar la release oficial en GitHub (confirmado por el autor).
+
+**Seguimiento pospublicación (verificaciones aún no confirmadas):**
 
 - [ ] Confirmar que el commit de los iconos esté desplegado y verificar el favicon en producción.
 - [ ] Comprobar `/en`, catálogo, fichas, filtros, cambio de idioma, enlaces y descarga de ambos CV en producción.
 - [ ] Verificar sitemap, canónicas, `hreflang`, accesibilidad básica y responsive en producción.
 - [ ] Confirmar en producción que los proyectos internos no autorizados siguen excluidos.
-- [ ] Crear el tag `v1.0.0` y, opcionalmente, una release en GitHub al cerrar las verificaciones.
 
 **Alcance público inicial:** Bondiala, Fulbacho v2 y Patitas-Vet, además de perfil, experiencia, formación, contactos y CV bilingües.
 
@@ -86,6 +90,8 @@ Construir y mantener un portfolio profesional bilingüe que presente experiencia
 ## Próximas versiones
 
 ### v1.1.0 — Contenido orientado a resultados
+
+**Estado:** próxima versión planificada.
 
 **Objetivo:** presentar mejor el valor profesional de cada proyecto.
 
