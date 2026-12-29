@@ -1,5 +1,278 @@
 [
   {
+    "id": "pymes",
+    "slug": "pymes",
+    "type": "professional",
+    "status": "active",
+    "published": true,
+    "featured": true,
+    "featuredOrder": 1,
+    "catalogOrder": 1,
+    "categories": [
+      "fullstack",
+      "backend",
+      "integrations"
+    ],
+    "technologies": [
+      "python",
+      "django",
+      "drf",
+      "javascript",
+      "html",
+      "css",
+      "postgresql",
+      "docker",
+      "nginx",
+      "gunicorn",
+      "rest"
+    ],
+    "disclosure": "internal-approved",
+    "lastReviewed": "2026-12-29",
+    "content": {
+      "es": {
+        "name": "PYMES",
+        "subtitle": "Gestión empresarial y trazabilidad contable",
+        "summary": "Centraliza compras, ventas, tesorería y contabilidad fiscal para equipos que operan en distintas unidades de negocio.",
+        "description": "El sistema vincula comprobantes comerciales con sus pagos, cobros y movimientos contables. Desarrollado en equipo, responde a la necesidad de trabajar con diferentes empresas y unidades operativas sin perder el control de permisos ni la trazabilidad de las operaciones.",
+        "audience": "Equipos administrativos, comerciales y contables de pequeñas y medianas empresas.",
+        "highlights": [
+          "Registro de compras y ventas, gestión de saldos, órdenes de pago y cobros.",
+          "Facturación electrónica e integración fiscal con ARCA.",
+          "Plan de cuentas, asientos, impuestos y movimientos de fondos.",
+          "Operación multiempresa y multiunidad con permisos contextuales.",
+          "API REST para integrar información operativa."
+        ],
+        "architecture": "Aplicación modular en Django con servicios de dominio compartidos entre la web y Django REST Framework. PostgreSQL mantiene registros comerciales y contables; Docker Compose organiza el entorno de despliegue. La integración con servicios fiscales complementa los flujos internos.",
+        "challenges": [
+          "Distinguir el contexto operativo y la entidad fiscal para aplicar permisos y registrar comprobantes correctamente.",
+          "Mantener asientos balanceados y controlar la concurrencia en operaciones que afectan fondos y saldos.",
+          "Distribuir compras entre unidades sin perder la unidad de origen de las operaciones.",
+          "Preservar la relación entre documentos, movimientos y reversiones para reconstruir su historial."
+        ],
+        "results": [
+          "La relación entre comprobantes y movimientos permite consultar el origen de los saldos y seguir sus cambios.",
+          "La estructura de permisos facilita el trabajo de varios equipos en un mismo sistema con acceso delimitado."
+        ],
+        "limitations": [
+          "Sistema de uso interno. No se publican datos, código, documentos ni pantallas reales. No se informan métricas de impacto no verificadas."
+        ],
+        "note": "Desarrollo colaborativo. La ficha describe las capacidades del sistema y no atribuye todas sus implementaciones a una sola persona.",
+        "stack": {
+          "backend": [
+            "python",
+            "django",
+            "drf"
+          ],
+          "frontend": [
+            "javascript",
+            "html",
+            "css"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "infrastructure": [
+            "docker",
+            "nginx",
+            "gunicorn"
+          ],
+          "integrations": [
+            "rest"
+          ]
+        }
+      },
+      "en": {
+        "name": "PYMES",
+        "subtitle": "Business management and accounting traceability",
+        "summary": "Centralizes purchasing, sales, treasury, and tax accounting for teams operating across multiple business units.",
+        "description": "The system connects commercial documents to their payments, collections, and accounting entries. Built collaboratively, it addresses the need to work across companies and business units while preserving access control and transaction traceability.",
+        "audience": "Administrative, commercial, and accounting teams at small and medium-sized businesses.",
+        "highlights": [
+          "Purchase and sales records, balances, payment orders, and collections.",
+          "Electronic invoicing and Argentine tax integration with ARCA.",
+          "Chart of accounts, journal entries, taxes, and fund movements.",
+          "Multi-company and multi-unit operations with context-based permissions.",
+          "REST API for operational information integration."
+        ],
+        "architecture": "A modular Django application with shared domain services for the web interface and Django REST Framework. PostgreSQL stores business and accounting records; Docker Compose organizes the deployment environment. Tax service integrations support internal workflows.",
+        "challenges": [
+          "Distinguish operational context from the tax entity to apply permissions and record documents correctly.",
+          "Keep accounting entries balanced and handle concurrency in operations affecting funds and balances.",
+          "Allocate purchases across business units without losing the original operational context.",
+          "Preserve relationships between documents, entries, and reversals so their history can be reconstructed."
+        ],
+        "results": [
+          "Linking documents to accounting entries makes balances and their changes easier to trace.",
+          "Context-based permissions allow multiple teams to work in a shared system with scoped access."
+        ],
+        "limitations": [
+          "Internal system. Real data, source code, documents, and screenshots are not disclosed. No unverified impact metrics are reported."
+        ],
+        "note": "Collaborative development. This case study describes the system without attributing every implementation to one contributor.",
+        "stack": {
+          "backend": [
+            "python",
+            "django",
+            "drf"
+          ],
+          "frontend": [
+            "javascript",
+            "html",
+            "css"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "infrastructure": [
+            "docker",
+            "nginx",
+            "gunicorn"
+          ],
+          "integrations": [
+            "rest"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "notificate",
+    "slug": "notificate",
+    "type": "professional",
+    "status": "completed",
+    "published": true,
+    "featured": true,
+    "featuredOrder": 2,
+    "catalogOrder": 2,
+    "categories": [
+      "fullstack",
+      "automation",
+      "ai",
+      "integrations"
+    ],
+    "technologies": [
+      "python",
+      "django",
+      "fastapi",
+      "javascript",
+      "postgresql",
+      "selenium",
+      "openai",
+      "docker",
+      "nginx",
+      "gunicorn",
+      "rest"
+    ],
+    "disclosure": "internal-approved",
+    "lastReviewed": "2026-12-29",
+    "content": {
+      "es": {
+        "name": "Notificate",
+        "subtitle": "Automatización y seguimiento inteligente de notificaciones fiscales",
+        "summary": "Centraliza notificaciones de organismos argentinos, automatiza su consulta y ayuda a priorizar novedades mediante clasificación, resúmenes con IA y correo electrónico.",
+        "description": "Notificate fue desarrollado en equipo para evitar consultar múltiples portales por separado. Reunía comunicaciones y adjuntos en una bandeja común, asociándolos con el acceso y la entidad representada. El proyecto se lanzó y posteriormente quedó en desuso.",
+        "audience": "Contribuyentes y equipos contables que gestionan comunicaciones de distintas entidades.",
+        "highlights": [
+          "Consulta manual o programada de ARCA, ARBA, AGIP, TAD y AGIP TAD.",
+          "Bandeja centralizada con filtros, archivos adjuntos y seguimiento de lectura.",
+          "Gestión de accesos y entidades delegadas cuando el organismo lo admite.",
+          "Clasificación de relevancia, resúmenes con IA y avisos por correo."
+        ],
+        "architecture": "Django y PostgreSQL gestionan la interfaz, los accesos y la persistencia. Un servicio FastAPI utiliza Selenium y servicios SOAP para consultar fuentes externas. Celery, RabbitMQ y Celery Beat coordinan las tareas asíncronas y programadas. OpenAI y scikit-learn apoyan el procesamiento de texto mediante embeddings, Random Forest y resúmenes.",
+        "challenges": [
+          "Unificar fuentes heterogéneas mediante adaptadores independientes y un modelo común de comunicaciones.",
+          "Diferenciar el acceso utilizado de la entidad a la que corresponde cada aviso.",
+          "Evitar altas duplicadas en consultas repetidas y acotar reintentos ante fallos transitorios.",
+          "Combinar reglas por palabras clave, clasificación y resúmenes para facilitar la revisión de novedades."
+        ],
+        "results": [
+          "La bandeja centralizada reducía la necesidad de recorrer portales por separado.",
+          "La programación de consultas y los avisos por correo facilitaban el seguimiento de novedades."
+        ],
+        "limitations": [
+          "Proyecto discontinuado y actualmente en desuso. No se afirma que las integraciones sigan operativas.",
+          "No hay métricas verificadas de ahorro de tiempo o precisión de la clasificación."
+        ],
+        "note": "Desarrollo colaborativo. El proyecto se lanzó bajo el nombre Notificate y actualmente se encuentra en desuso.",
+        "stack": {
+          "backend": [
+            "python",
+            "django",
+            "fastapi"
+          ],
+          "frontend": [
+            "javascript"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "integrations": [
+            "selenium",
+            "openai",
+            "rest"
+          ],
+          "infrastructure": [
+            "docker",
+            "nginx",
+            "gunicorn"
+          ]
+        }
+      },
+      "en": {
+        "name": "Notificate",
+        "subtitle": "Automated and intelligent tax notification tracking",
+        "summary": "Centralizes notifications from Argentine authorities, automates retrieval, and helps prioritize updates through classification, AI summaries, and email alerts.",
+        "description": "Notificate was built collaboratively to avoid checking multiple portals separately. It brought messages and attachments into one inbox, associated with the access used and the represented entity. The project was launched and later discontinued.",
+        "audience": "Taxpayers and accounting teams managing communications for multiple entities.",
+        "highlights": [
+          "Manual or scheduled retrieval from ARCA, ARBA, AGIP, TAD, and AGIP TAD.",
+          "Centralized inbox with filters, attachments, and read status.",
+          "Management of portal access and represented entities where supported.",
+          "Relevance classification, AI summaries, and email alerts."
+        ],
+        "architecture": "Django and PostgreSQL manage the interface, access records, and persistence. A separate FastAPI service uses Selenium and SOAP services to retrieve external information. Celery, RabbitMQ, and Celery Beat coordinate asynchronous and scheduled work. OpenAI and scikit-learn support text processing through embeddings, Random Forest classification, and summarization.",
+        "challenges": [
+          "Unify heterogeneous sources using independent adapters and a shared notification model.",
+          "Separate the access used from the entity to which a notification belongs.",
+          "Prevent duplicate records during repeated retrieval and limit retries on transient failures.",
+          "Combine keyword rules, classification, and summarization to help review new messages."
+        ],
+        "results": [
+          "The centralized inbox reduced the need to open each portal separately.",
+          "Scheduled retrieval and email alerts made updates easier to follow."
+        ],
+        "limitations": [
+          "Discontinued and no longer in use. Current connector availability is not claimed.",
+          "There are no verified metrics for time savings or classification accuracy."
+        ],
+        "note": "Collaborative development. The project launched under the name Notificate and is no longer in use.",
+        "stack": {
+          "backend": [
+            "python",
+            "django",
+            "fastapi"
+          ],
+          "frontend": [
+            "javascript"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "integrations": [
+            "selenium",
+            "openai",
+            "rest"
+          ],
+          "infrastructure": [
+            "docker",
+            "nginx",
+            "gunicorn"
+          ]
+        }
+      }
+    }
+  },
+  {
     "id": "bondiala",
     "slug": "bondiala",
     "type": "personal",
@@ -8,18 +281,35 @@
     "featured": true,
     "featuredOrder": 3,
     "catalogOrder": 3,
-    "categories": ["fullstack", "geospatial"],
-    "technologies": ["nextjs", "react", "typescript", "python", "django", "drf", "postgresql"],
+    "categories": [
+      "fullstack",
+      "geospatial"
+    ],
+    "technologies": [
+      "python",
+      "django",
+      "drf",
+      "nextjs",
+      "react",
+      "typescript",
+      "postgresql",
+      "docker",
+      "nginx",
+      "rest"
+    ],
     "disclosure": "public",
+    "lastReviewed": "2026-12-29",
     "content": {
       "es": {
         "name": "Bondiala",
         "subtitle": "Registro de viajes en colectivo y colección de paradas",
-        "summary": "Explorá líneas, ramales y sentidos en el mapa. Registrá viajes en recorridos habilitados y sumá a tu colección las paradas del tramo.",
-        "description": "La selección de paradas de subida y bajada se sincroniza entre el mapa y la lista. El servidor verifica que pertenezcan al mismo recorrido y estén en el orden correcto antes de acreditar las paradas recorridas.",
+        "summary": "Convierte los viajes en colectivo en una colección personal de paradas, con mapas interactivos, historial y gamificación.",
+        "description": "Bondiala surge de la idea de explorar el AMBA a través de los colectivos utilizados. Permite elegir un recorrido y las paradas de subida y bajada desde el mapa o la lista. El backend valida la secuencia y acredita el tramo sin duplicar premios.",
         "highlights": [
           "Catálogo de recorridos con trazados, paradas e indicadores de disponibilidad.",
-          "Historial privado, progreso por línea, ramal y sentido, y premios por completar recorridos."
+          "Historial privado, progreso por línea, ramal y sentido, y premios por completar recorridos.",
+          "Puntos, niveles, logros y rankings; seguimiento de otros perfiles con controles de visibilidad.",
+          "Importación y revisión de datos públicos, con trazabilidad de asociaciones espaciales."
         ],
         "architecture": "El frontend en Next.js, React y TypeScript usa MapLibre GL para el mapa y consume una API de Django REST Framework. PostgreSQL/PostGIS almacena el historial y los datos geográficos. Un CSV maestro define el catálogo y el GeoJSON de BA Data aporta geometrías y paradas a recorridos existentes.",
         "challenges": [
@@ -30,16 +320,46 @@
         "limitations": [
           "MVP local con cobertura parcial. La fuente oficial de paradas declara alcance CABA. Solo se pueden registrar viajes en recorridos con trazado y una secuencia oficial utilizable.",
           "El registro de viajes requiere conexión. Quedan pendientes trazados y asociaciones espaciales, además de la puesta en operación de servicios como SMTP."
-        ]
+        ],
+        "audience": "Personas interesadas en explorar el transporte público y coleccionar paradas recorridas.",
+        "results": [
+          "El catálogo distingue recorridos disponibles de aquellos con información insuficiente para registrar viajes.",
+          "El historial y el progreso pueden conservarse aunque se actualicen los datos geográficos."
+        ],
+        "note": "Proyecto personal de desarrollo individual. El alcance actual es un MVP local y no cuenta con una demo pública confirmada.",
+        "stack": {
+          "backend": [
+            "python",
+            "django",
+            "drf"
+          ],
+          "frontend": [
+            "nextjs",
+            "react",
+            "typescript"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "infrastructure": [
+            "docker",
+            "nginx"
+          ],
+          "integrations": [
+            "rest"
+          ]
+        }
       },
       "en": {
         "name": "Bondiala",
         "subtitle": "Bus trip tracking and stop collection",
-        "summary": "Explore bus lines, route variants, and directions on a map. Log trips on eligible routes and collect the stops along each trip.",
-        "description": "Boarding and alighting selections stay in sync between the map and the stop list. Before crediting stops, the server checks that both stops belong to the same route and appear in the correct order.",
+        "summary": "Turns bus trips into a personal collection of stops, with interactive maps, trip history, and gamification.",
+        "description": "Bondiala is designed around exploring the Buenos Aires metropolitan area through the buses people take. Users select a route and boarding and alighting stops on a map or list. The backend validates the sequence and credits the segment without duplicate rewards.",
         "highlights": [
           "Route catalog with paths, stops, and indicators showing whether trips can be logged.",
-          "Private trip history, progress by line, route variant, and direction, and rewards for completing routes."
+          "Private trip history, progress by line, route variant, and direction, and rewards for completing routes.",
+          "Points, levels, achievements, and rankings; profile following with visibility controls.",
+          "Public data imports and reviews, with traceability of spatial matches."
         ],
         "architecture": "The Next.js, React, and TypeScript frontend uses MapLibre GL for the map and consumes a Django REST Framework API. PostgreSQL/PostGIS stores trip history and geographic data. A master CSV defines the catalog, and GeoJSON from BA Data adds geometry and stops to existing routes.",
         "challenges": [
@@ -50,7 +370,35 @@
         "limitations": [
           "Local MVP with partial coverage. The official stop source covers the City of Buenos Aires. Trip logging is available only on routes with a path and a usable official stop sequence.",
           "Logging trips requires an internet connection. Route geometry, spatial matches, and operational services such as production email delivery are still pending."
-        ]
+        ],
+        "audience": "People interested in exploring public transport and collecting stops they have visited.",
+        "results": [
+          "The catalog distinguishes available routes from those lacking enough information to log trips.",
+          "Trip history and progress can be preserved when geographic data is updated."
+        ],
+        "note": "Independent personal project. The current scope is a local MVP, with no confirmed public demo.",
+        "stack": {
+          "backend": [
+            "python",
+            "django",
+            "drf"
+          ],
+          "frontend": [
+            "nextjs",
+            "react",
+            "typescript"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "infrastructure": [
+            "docker",
+            "nginx"
+          ],
+          "integrations": [
+            "rest"
+          ]
+        }
       }
     }
   },
@@ -58,35 +406,633 @@
     "id": "fulbacho",
     "slug": "fulbacho",
     "type": "personal",
-    "status": "unknown",
+    "status": "active",
     "published": true,
     "featured": true,
     "featuredOrder": 4,
     "catalogOrder": 4,
-    "categories": ["fullstack"],
-    "technologies": ["django", "fastapi", "postgresql"],
+    "categories": [
+      "fullstack",
+      "backend"
+    ],
+    "technologies": [
+      "python",
+      "django",
+      "fastapi",
+      "html",
+      "css",
+      "javascript",
+      "postgresql",
+      "docker",
+      "rest"
+    ],
     "disclosure": "public",
-    "links": { "repository": "https://github.com/julitaiter/fulbacho" },
+    "links": {
+      "repository": "https://github.com/julitaiter/fulbacho",
+      "demo": "https://fulbacho.onrender.com/"
+    },
+    "lastReviewed": "2026-12-29",
     "content": {
       "es": {
         "name": "Fulbacho v2",
-        "subtitle": "Registro de partidos de fútbol entre amigos",
-        "summary": "Organizá grupos, registrá goles y consultá estadísticas por jugador.",
-        "description": "Organiza el historial de partidos y goles por grupo, con participantes habituales y ocasionales.",
+        "subtitle": "Historial y estadísticas de fútbol entre amigos",
+        "summary": "Organiza grupos, registra partidos y goles, y genera estadísticas individuales y rankings a partir de su historial.",
+        "description": "Los grupos de amigos pueden conservar resultados sin llevar planillas separadas ni perder el historial de participantes ocasionales. El sistema admite equipos de distintos tamaños, suplentes, goles anónimos y jugadores sin cuenta.",
+        "audience": "Grupos de amigos que juegan al fútbol de manera habitual.",
+        "highlights": [
+          "Grupos con miembros, roles y acceso de invitados de solo lectura.",
+          "Jugadores habituales y ocasionales, con historial recuperable.",
+          "Registro de partidos, alineaciones, resultados y goles.",
+          "Estadísticas individuales, rankings y rachas.",
+          "Importación y exportación de jugadores y partidos en CSV."
+        ],
+        "architecture": "Django renderiza la interfaz y gestiona sesiones; FastAPI concentra reglas de negocio, autenticación y permisos mediante una API REST. SQLAlchemy y PostgreSQL mantienen los datos. Docker organiza los servicios, con despliegue en Render.",
         "challenges": [
-          "Separar cuentas, jugadores habituales y participantes ocasionales para conservar su historial.",
-          "Guardar el marcador y los goles de un partido en una misma transacción para mantenerlos consistentes."
-        ]
+          "Separar cuentas, habituales y participaciones ocasionales para vincular historiales sin fusionar identidades por nombre.",
+          "Registrar partidos, participaciones y goles en una transacción, manteniendo consistente el marcador.",
+          "Derivar estadísticas y rankings de los hechos registrados, aplicando mínimos de participación cuando corresponde.",
+          "Validar permisos de grupo en la API y permitir acceso de invitados sin edición."
+        ],
+        "results": [
+          "El grupo puede consultar resultados, alineaciones y rendimiento en un historial compartido.",
+          "El registro admite partidos aunque no se conozca el autor de todos los goles."
+        ],
+        "limitations": [
+          "La importación CSV procesa registros por fila; un error no necesariamente revierte filas anteriores. No se reportan métricas de adopción."
+        ],
+        "note": "Desarrollo individual. Aplicación publicada en Render.",
+        "stack": {
+          "backend": [
+            "python",
+            "django",
+            "fastapi"
+          ],
+          "frontend": [
+            "html",
+            "css",
+            "javascript"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "infrastructure": [
+            "docker"
+          ],
+          "integrations": [
+            "rest"
+          ]
+        }
       },
       "en": {
         "name": "Fulbacho v2",
-        "subtitle": "Football match tracking for groups of friends",
-        "summary": "Organize groups, record goals, and view individual player stats.",
-        "description": "Keeps match and goal history by group, with support for regular and occasional players.",
+        "subtitle": "Football match history and statistics for friends",
+        "summary": "Organizes groups, records matches and goals, and generates player statistics and rankings from match history.",
+        "description": "Groups of friends can keep results without separate spreadsheets or losing occasional-player histories. The system supports different team sizes, substitutes, anonymous goals, and players without accounts.",
+        "audience": "Groups of friends who play football regularly.",
+        "highlights": [
+          "Groups with members, roles, and read-only guest access.",
+          "Regular and occasional players with recoverable histories.",
+          "Match, lineup, result, and goal tracking.",
+          "Individual statistics, rankings, and streaks.",
+          "CSV import and export for players and matches."
+        ],
+        "architecture": "Django renders the interface and manages sessions; FastAPI centralizes business rules, authentication, and permissions through a REST API. SQLAlchemy and PostgreSQL store data. Docker organizes the services, with deployment on Render.",
         "challenges": [
-          "Model accounts, regular players, and occasional players separately to preserve player history.",
-          "Save the score and goals in a single transaction so the match record stays consistent."
-        ]
+          "Separate accounts, regular players, and occasional appearances to link histories without merging identities by name.",
+          "Save matches, appearances, and goals in a single transaction to keep the score consistent.",
+          "Derive statistics and rankings from recorded facts, applying minimum participation thresholds where relevant.",
+          "Validate group permissions in the API while allowing read-only guest access."
+        ],
+        "results": [
+          "Groups can review results, lineups, and performance from a shared match history.",
+          "Matches can be recorded even when some goal scorers are unknown."
+        ],
+        "limitations": [
+          "CSV imports process records row by row; an error does not necessarily roll back previous rows. No adoption metrics are reported."
+        ],
+        "note": "Independent development. Application deployed on Render.",
+        "stack": {
+          "backend": [
+            "python",
+            "django",
+            "fastapi"
+          ],
+          "frontend": [
+            "html",
+            "css",
+            "javascript"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "infrastructure": [
+            "docker"
+          ],
+          "integrations": [
+            "rest"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "saldos-iva",
+    "slug": "saldos-iva",
+    "type": "professional",
+    "status": "active",
+    "published": true,
+    "featured": false,
+    "catalogOrder": 5,
+    "categories": [
+      "automation",
+      "desktop",
+      "integrations"
+    ],
+    "technologies": [
+      "python",
+      "selenium",
+      "ms-graph"
+    ],
+    "disclosure": "internal-approved",
+    "lastReviewed": "2026-12-29",
+    "content": {
+      "es": {
+        "name": "Saldos IVA",
+        "subtitle": "Automatización de consultas fiscales y actualización de Excel",
+        "summary": "Consulta y consolida datos de IVA para múltiples contribuyentes, procesando compras, ventas y saldos para actualizar planillas compartidas.",
+        "description": "Desarrollado para un proceso recurrente de equipos contables, automatiza tareas de consulta en ARCA y carga de resultados. El equipo selecciona los contribuyentes en Excel y puede revisar los importes y estados de cada ejecución.",
+        "audience": "Equipos contables que realizan consultas periódicas de IVA.",
+        "highlights": [
+          "Lectura de la planilla de trabajo del período y selección de consultas pendientes.",
+          "Automatización de navegación y consolidación de importes de compras, ventas y saldos anteriores.",
+          "Procesamiento por lotes, con paralelismo configurable.",
+          "Actualización de Excel mediante Microsoft Graph y registro de estados de consulta.",
+          "Interfaz de seguimiento y posibilidad de ejecución desatendida."
+        ],
+        "architecture": "Aplicación Python con interfaz PyQt5. Selenium automatiza las consultas en ARCA; Microsoft Graph permite leer y actualizar libros Excel compartidos en SharePoint u OneDrive. El procesamiento agrupa consultas y registra resultados para retomar ejecuciones.",
+        "challenges": [
+          "Agrupar consultas por cuenta administradora y limitar el paralelismo para organizar el procesamiento.",
+          "Combinar importes y saldos previos con los ajustes registrados, respetando los flujos de revisión del equipo.",
+          "Usar los estados persistidos para no repetir consultas exitosas y facilitar la recuperación ante errores."
+        ],
+        "results": [
+          "Disminuye la transcripción manual y centraliza resultados revisables en una planilla compartida.",
+          "El equipo puede detectar consultas que requieren atención y retomar el proceso desde estados registrados."
+        ],
+        "limitations": [
+          "Solución interna en uso. Los resultados apoyan la revisión contable; no sustituyen la validación fiscal profesional. No se publican datos ni métricas de ahorro no verificadas."
+        ],
+        "note": "Desarrollo individual, orientado a automatizar una necesidad operativa del equipo.",
+        "stack": {
+          "backend": [
+            "python"
+          ],
+          "integrations": [
+            "selenium",
+            "ms-graph"
+          ]
+        }
+      },
+      "en": {
+        "name": "Saldos IVA",
+        "subtitle": "Tax data automation and Excel updates",
+        "summary": "Retrieves and consolidates VAT data for multiple taxpayers, processing purchase, sales, and balance information to update shared spreadsheets.",
+        "description": "Built for a recurring accounting workflow, the application automates ARCA queries and results entry. The team selects taxpayers in Excel and can review amounts and statuses for each run.",
+        "audience": "Accounting teams performing recurring VAT checks.",
+        "highlights": [
+          "Read the current period spreadsheet and select pending queries.",
+          "Automate browser queries and consolidate purchases, sales, and previous balances.",
+          "Batch processing with configurable parallelism.",
+          "Update Excel through Microsoft Graph and record query statuses.",
+          "Progress interface and support for unattended execution."
+        ],
+        "architecture": "A Python application with a PyQt5 desktop interface. Selenium automates ARCA queries; Microsoft Graph reads and updates Excel workbooks shared in SharePoint or OneDrive. Processing groups queries and records outcomes so runs can resume.",
+        "challenges": [
+          "Group queries by administrator account and limit parallelism to organize processing.",
+          "Combine amounts and previous balances with recorded adjustments while preserving the team review workflow.",
+          "Use persisted statuses to avoid repeating successful queries and support recovery after errors."
+        ],
+        "results": [
+          "Reduces manual transcription and centralizes reviewable results in a shared workbook.",
+          "The team can identify queries requiring attention and resume processing from recorded statuses."
+        ],
+        "limitations": [
+          "Internal solution in use. Results support accounting review rather than replacing professional tax validation. No private data or unverified time-saving metrics are disclosed."
+        ],
+        "note": "Independent development addressing an operational need of the team.",
+        "stack": {
+          "backend": [
+            "python"
+          ],
+          "integrations": [
+            "selenium",
+            "ms-graph"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "mua-reservas",
+    "slug": "mua-reservas",
+    "type": "professional",
+    "status": "active",
+    "published": true,
+    "featured": false,
+    "catalogOrder": 6,
+    "categories": [
+      "automation",
+      "desktop",
+      "integrations"
+    ],
+    "technologies": [
+      "python",
+      "ms-graph",
+      "ms-entra"
+    ],
+    "disclosure": "internal-approved",
+    "lastReviewed": "2026-12-29",
+    "content": {
+      "es": {
+        "name": "MUA Reservas",
+        "subtitle": "Extracción de reservas desde PDF e integración con Excel",
+        "summary": "Transforma reportes PDF de reservas en registros revisables y los incorpora a una planilla compartida, evitando duplicados en el modo tabla.",
+        "description": "Aplicación de escritorio que reemplaza la transcripción manual de reportes de reservas. El usuario revisa una tabla con los datos extraídos antes de enviarlos a Excel, con validaciones sobre monedas, fechas y reservas existentes.",
+        "audience": "Equipos operativos que consolidan reservas a partir de reportes PDF.",
+        "highlights": [
+          "Extracción y normalización de identificadores, fechas, plataforma e importes.",
+          "Vista previa para revisión humana antes de cargar los datos.",
+          "Carga en segundo plano a libros Excel alojados en OneDrive o SharePoint.",
+          "Comprobación de IDs existentes para evitar duplicados y preservación de fórmulas en modo tabla.",
+          "Salida JSON opcional desde consola."
+        ],
+        "architecture": "Python y PyQt5 reúnen la extracción con pdfplumber, la validación y la interfaz de revisión. Microsoft Graph y MSAL permiten integrar Excel, con una carga separada del flujo de interacción.",
+        "challenges": [
+          "Interpretar reportes de formato conocido y detectar monedas ausentes o ambiguas antes de cargar registros.",
+          "Consultar identificadores existentes para omitir reservas ya registradas al repetir una carga.",
+          "Dejar las columnas no mapeadas sin valores explícitos en modo tabla, evitando reemplazar sus fórmulas."
+        ],
+        "results": [
+          "La vista previa permite identificar problemas antes de modificar la planilla.",
+          "La carga normalizada reduce la transcripción y permite reutilizar reportes sin duplicar reservas en el modo tabla."
+        ],
+        "limitations": [
+          "Trabaja con PDF de texto extraíble y formato esperado; no es un OCR ni un extractor universal. Sistema interno, sin datos reales ni métricas no verificadas."
+        ],
+        "note": "Desarrollo individual para una necesidad operativa del trabajo.",
+        "stack": {
+          "backend": [
+            "python"
+          ],
+          "integrations": [
+            "ms-graph",
+            "ms-entra"
+          ]
+        }
+      },
+      "en": {
+        "name": "MUA Reservas",
+        "subtitle": "Reservation extraction from PDFs and Excel integration",
+        "summary": "Transforms reservation PDF reports into reviewable records and inserts them into shared spreadsheets, avoiding duplicates in table mode.",
+        "description": "A desktop application that replaces manual transcription of reservation reports. Users review a preview of extracted records before sending them to Excel, with checks for currencies, dates, and existing reservations.",
+        "audience": "Operations teams consolidating bookings from PDF reports.",
+        "highlights": [
+          "Extract and normalize identifiers, stay dates, booking platforms, and amounts.",
+          "Human review through a preview table before uploading records.",
+          "Background upload to Excel workbooks in OneDrive or SharePoint.",
+          "Existing-ID checks and formula preservation in table mode.",
+          "Optional JSON output from the command line."
+        ],
+        "architecture": "Python and PyQt5 combine pdfplumber extraction, validation, and the review interface. Microsoft Graph and MSAL integrate Excel, with data upload separated from the interaction flow.",
+        "challenges": [
+          "Interpret reports with a known format and flag missing or ambiguous currencies before records are uploaded.",
+          "Check existing identifiers to skip already registered reservations when repeating an upload.",
+          "Keep unmapped table columns free of explicit values to avoid overwriting formulas."
+        ],
+        "results": [
+          "The preview helps identify issues before changing the workbook.",
+          "Normalized uploads reduce transcription and let reports be processed again without duplicate reservations in table mode."
+        ],
+        "limitations": [
+          "Works with extractable-text PDFs in the expected format; it is not OCR or a universal PDF extractor. Internal system; real data and unverified metrics are not disclosed."
+        ],
+        "note": "Independent development addressing a workplace operational need.",
+        "stack": {
+          "backend": [
+            "python"
+          ],
+          "integrations": [
+            "ms-graph",
+            "ms-entra"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "comanda",
+    "slug": "comanda",
+    "type": "personal",
+    "status": "active",
+    "published": true,
+    "featured": false,
+    "catalogOrder": 7,
+    "categories": [
+      "frontend"
+    ],
+    "technologies": [
+      "javascript",
+      "html",
+      "css"
+    ],
+    "disclosure": "public",
+    "links": {
+      "repository": "https://github.com/julitaiter/comanda",
+      "demo": "https://comanda-three.vercel.app/"
+    },
+    "lastReviewed": "2026-12-29",
+    "content": {
+      "es": {
+        "name": "Comanda",
+        "subtitle": "Gestión de pedidos grupales y distribución de gastos",
+        "summary": "Consolida pedidos individuales, distribuye gastos comunes y calcula saldos por persona, incluidos pagos parciales y adelantos por terceros.",
+        "description": "Comanda simplifica la organización de pedidos de comida en una reunión u oficina. Una única carga genera el pedido agrupado para el comercio y permite llevar las cuentas entre participantes, sin mantener planillas separadas.",
+        "audience": "Personas que organizan pedidos de comida grupales.",
+        "highlights": [
+          "Consolidación por producto, variedad y unidad de medida.",
+          "Reparto igualitario o proporcional de recargos y descuentos.",
+          "Registro de pagos parciales, imputaciones a terceros y saldos pendientes.",
+          "Persistencia local, importación y exportación de comandas en JSON.",
+          "Resúmenes para copiar, imprimir o compartir por WhatsApp."
+        ],
+        "architecture": "Aplicación estática con JavaScript modular y Vite, sin backend obligatorio. Los módulos separan el estado, la persistencia, las reglas de cálculo, la interfaz y la generación de textos. La comanda activa se conserva en el navegador.",
+        "challenges": [
+          "Normalizar nombres y variedades sin mezclar cantidades expresadas en unidades diferentes.",
+          "Modelar consumo, pago e imputación por separado para calcular correctamente adelantos y deudas.",
+          "Conservar o ajustar los pagos al editar o eliminar participantes, recalculando los saldos."
+        ],
+        "results": [
+          "Genera el pedido consolidado y las cuentas individuales a partir de la misma información.",
+          "Permite modificar el pedido y revisar los saldos sin rehacer las cuentas manualmente."
+        ],
+        "limitations": [
+          "No tiene cuentas ni sincronización entre dispositivos. El funcionamiento sin conexión del build no está verificado. No se afirma una adopción sostenida."
+        ],
+        "note": "Proyecto personal de desarrollo individual, publicado y disponible para su uso.",
+        "stack": {
+          "frontend": [
+            "javascript",
+            "html",
+            "css"
+          ]
+        }
+      },
+      "en": {
+        "name": "Comanda",
+        "subtitle": "Group food orders and expense splitting",
+        "summary": "Consolidates individual orders, splits shared expenses, and calculates per-person balances, including partial payments and advances paid by others.",
+        "description": "Comanda simplifies organizing food orders for gatherings or offices. A single set of entries generates the combined order for the vendor and tracks participant balances without separate spreadsheets.",
+        "audience": "People organizing group food orders.",
+        "highlights": [
+          "Consolidate orders by product, variety, and unit of measure.",
+          "Split surcharges and discounts equally or in proportion to consumption.",
+          "Record partial payments, allocations to other participants, and outstanding balances.",
+          "Local persistence and JSON import and export.",
+          "Summaries to copy, print, or share through WhatsApp."
+        ],
+        "architecture": "A static application built with modular JavaScript and Vite, with no required backend. Modules separate state, persistence, calculations, presentation, and text generation. The active order is stored in the browser.",
+        "challenges": [
+          "Normalize product names and varieties without combining incompatible units.",
+          "Model consumption, payments, and allocations separately to calculate advances and debts correctly.",
+          "Preserve or adjust payments when editing or removing participants and recalculate balances."
+        ],
+        "results": [
+          "Generates the consolidated order and individual balances from the same information.",
+          "Allows changes to orders and balances without recalculating everything manually."
+        ],
+        "limitations": [
+          "No accounts or cross-device synchronization. Offline behavior of the built application has not been verified. Sustained adoption is not claimed."
+        ],
+        "note": "Independent personal project, published and available for use.",
+        "stack": {
+          "frontend": [
+            "javascript",
+            "html",
+            "css"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "tablet-dashboard",
+    "slug": "tablet-dashboard",
+    "type": "personal",
+    "status": "active",
+    "published": true,
+    "featured": false,
+    "catalogOrder": 8,
+    "categories": [
+      "fullstack",
+      "integrations"
+    ],
+    "technologies": [
+      "python",
+      "fastapi",
+      "javascript",
+      "html",
+      "css",
+      "postgresql",
+      "rest"
+    ],
+    "disclosure": "public",
+    "lastReviewed": "2026-12-29",
+    "content": {
+      "es": {
+        "name": "Tablet Dashboard",
+        "subtitle": "Panel familiar para reutilizar una tablet antigua",
+        "summary": "Combina reloj, marco digital y Google Calendar en una tablet antigua, conservando la última agenda descargada para consultarla durante cortes de conexión.",
+        "description": "Proyecto doméstico en uso que recupera una tablet en desuso como pantalla de consulta familiar. Las restricciones de su navegador motivaron una interfaz distribuida como HTML local, mientras la autorización de Google se realiza desde un navegador moderno.",
+        "audience": "Familias que quieren consultar la hora, fotografías y eventos desde una pantalla común del hogar.",
+        "highlights": [
+          "Reloj y marco digital personalizables con fotografías locales.",
+          "Agenda mensual y semanal con eventos simultáneos y que cruzan medianoche.",
+          "Consulta de la última agenda descargada durante cortes de conectividad.",
+          "Selección de calendarios de Google y sincronización mediante una API.",
+          "Preferencias persistentes en el dispositivo."
+        ],
+        "architecture": "Frontend HTML, CSS y JavaScript ES5 con almacenamiento local. Un backend FastAPI gestiona OAuth 2.0 con PKCE, consulta Google Calendar y persiste instantáneas en PostgreSQL. La tablet consume la API usando una credencial revocable independiente de la autorización de Google.",
+        "challenges": [
+          "Adaptar la distribución del frontend y la autenticación a un dispositivo con navegador antiguo.",
+          "Conservar la última agenda válida si falla una consulta y publicar una instantánea nueva solo al completar el proceso.",
+          "Representar solapamientos, eventos de día completo y eventos que atraviesan distintos días.",
+          "Separar el acceso de solo lectura a Calendar de las credenciales de consulta del dispositivo."
+        ],
+        "results": [
+          "Da un nuevo uso cotidiano a hardware que estaba en desuso.",
+          "Permite consultar eventos previamente descargados sin depender de una conexión disponible en ese momento."
+        ],
+        "limitations": [
+          "La agenda offline se limita a la última instantánea descargada. La integración con Google Photos es futura; no se afirma el funcionamiento de un programador externo sin confirmación."
+        ],
+        "note": "Desarrollo individual y uso doméstico confirmado. No se publican fotografías, calendarios ni información privada.",
+        "stack": {
+          "backend": [
+            "python",
+            "fastapi"
+          ],
+          "frontend": [
+            "javascript",
+            "html",
+            "css"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "integrations": [
+            "rest"
+          ]
+        }
+      },
+      "en": {
+        "name": "Tablet Dashboard",
+        "subtitle": "Family dashboard for repurposing an old tablet",
+        "summary": "Combines a clock, digital photo frame, and Google Calendar on an older tablet, keeping the last downloaded agenda available during connectivity interruptions.",
+        "description": "A household project in use that repurposes an unused tablet as a shared family display. Its legacy browser constraints led to a local HTML interface, while Google authorization takes place in a modern browser.",
+        "audience": "Families who want to view the time, photos, and events on a shared household display.",
+        "highlights": [
+          "Customizable clock and digital frame with local photos.",
+          "Monthly and weekly agenda with overlapping and overnight events.",
+          "Access the last downloaded agenda during connectivity interruptions.",
+          "Select Google calendars and synchronize through an API.",
+          "Persistent device preferences."
+        ],
+        "architecture": "HTML, CSS, and ES5 JavaScript frontend with local storage. A FastAPI backend manages OAuth 2.0 with PKCE, retrieves Google Calendar events, and persists snapshots in PostgreSQL. The tablet consumes the API with a revocable credential separate from Google authorization.",
+        "challenges": [
+          "Adapt frontend distribution and authentication to a device with a legacy browser.",
+          "Preserve the last valid agenda when retrieval fails and publish a new snapshot only after the process completes.",
+          "Represent overlapping, all-day, and cross-midnight events.",
+          "Separate read-only Calendar access from device credentials."
+        ],
+        "results": [
+          "Repurposes unused hardware for a practical daily household use.",
+          "Provides access to previously downloaded events without requiring an active connection at that moment."
+        ],
+        "limitations": [
+          "Offline information is limited to the last downloaded snapshot. Google Photos integration is planned; operation of an external scheduler is not claimed without confirmation."
+        ],
+        "note": "Independent development and confirmed household use. Private photos, calendars, and information are not disclosed.",
+        "stack": {
+          "backend": [
+            "python",
+            "fastapi"
+          ],
+          "frontend": [
+            "javascript",
+            "html",
+            "css"
+          ],
+          "data": [
+            "postgresql"
+          ],
+          "integrations": [
+            "rest"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "web-personal",
+    "slug": "web-personal",
+    "type": "personal",
+    "status": "active",
+    "published": true,
+    "featured": false,
+    "catalogOrder": 9,
+    "categories": [
+      "frontend"
+    ],
+    "technologies": [
+      "nextjs",
+      "react",
+      "typescript"
+    ],
+    "disclosure": "public",
+    "links": {
+      "demo": "https://juliantaiter.dev.ar/"
+    },
+    "lastReviewed": "2026-12-29",
+    "content": {
+      "es": {
+        "name": "Web personal",
+        "subtitle": "Sitio profesional bilingüe y catálogo de proyectos",
+        "summary": "Reúne experiencia, formación, habilidades, CV y casos de estudio en una web bilingüe con contenido estructurado y despliegue reproducible.",
+        "description": "La web personal nace de la necesidad de contar con una presentación profesional propia y fácil de actualizar. Su contenido está desacoplado de los componentes, de modo que una nueva ficha puede incorporarse sin diseñar una página particular.",
+        "audience": "Recruiters, equipos técnicos y personas interesadas en conocer el recorrido profesional del autor.",
+        "highlights": [
+          "Perfil y CV descargable en español e inglés.",
+          "Catálogo dinámico de proyectos con filtros combinables y páginas de detalle.",
+          "Contenidos JSON validados con Zod y navegación que conserva el idioma.",
+          "Diseño adaptable y verificaciones de accesibilidad y SEO.",
+          "Despliegue en Vercel con dominio propio y herramientas de medición."
+        ],
+        "architecture": "Next.js, React, TypeScript y Tailwind CSS. JSON versionado y esquemas Zod habilitan la generación de rutas, el orden editorial y la validación de datos. La web se publica con Vercel y utiliza Web Analytics y Speed Insights.",
+        "challenges": [
+          "Separar contenido y presentación para generar rutas y fichas sin componentes específicos por proyecto.",
+          "Mantener traducciones, enlaces, filtros y orden editorial coherentes entre ambos idiomas.",
+          "Excluir borradores del contenido público y verificar la publicación mediante pruebas automatizadas."
+        ],
+        "results": [
+          "La web permite consultar el perfil y los proyectos desde un dominio propio.",
+          "El catálogo se puede ampliar mediante contenido estructurado manteniendo las mismas rutas y componentes."
+        ],
+        "limitations": [
+          "No se incluyen todavía funcionalidades futuras como el asistente con IA. Las métricas de rendimiento corresponden a mediciones puntuales, no a resultados permanentes."
+        ],
+        "note": "Desarrollo individual; la web está publicada y evoluciona mediante una hoja de ruta versionada.",
+        "stack": {
+          "frontend": [
+            "nextjs",
+            "react",
+            "typescript"
+          ]
+        }
+      },
+      "en": {
+        "name": "Personal website",
+        "subtitle": "Bilingual professional website and project catalog",
+        "summary": "Brings experience, education, skills, CVs, and case studies together in a bilingual website with structured content and a reproducible deployment workflow.",
+        "description": "The website was created to provide an independent professional presence that is easy to update. Content is decoupled from components, allowing new case studies to be added without designing a dedicated page for each project.",
+        "audience": "Recruiters, technical teams, and people interested in the author’s professional background.",
+        "highlights": [
+          "Bilingual professional profile and downloadable CVs.",
+          "Dynamic project catalog with combined filters and detail pages.",
+          "JSON content validated with Zod and navigation that preserves language.",
+          "Responsive design, accessibility checks, and SEO validation.",
+          "Vercel deployment with a custom domain and monitoring tools."
+        ],
+        "architecture": "Next.js, React, TypeScript, and Tailwind CSS. Versioned JSON and Zod schemas support route generation, editorial ordering, and content validation. The site is deployed on Vercel and uses Web Analytics and Speed Insights.",
+        "challenges": [
+          "Separate content and presentation to generate routes and case studies without project-specific components.",
+          "Keep translations, links, filters, and editorial ordering consistent across languages.",
+          "Exclude editorial drafts from public content and verify publication with automated tests."
+        ],
+        "results": [
+          "The website provides a single location to review the professional profile and projects under a custom domain.",
+          "The catalog can grow through structured content while reusing the existing routes and components."
+        ],
+        "limitations": [
+          "Future features such as the AI assistant are not included yet. Performance measurements are point-in-time observations, not permanent results."
+        ],
+        "note": "Independent development; the website is live and evolves through a versioned roadmap.",
+        "stack": {
+          "frontend": [
+            "nextjs",
+            "react",
+            "typescript"
+          ]
+        }
       }
     }
   },
@@ -94,48 +1040,103 @@
     "id": "patitas-vet",
     "slug": "patitas-vet",
     "type": "academic",
-    "status": "unknown",
+    "status": "completed",
     "published": true,
     "featured": false,
-    "catalogOrder": 7,
+    "catalogOrder": 10,
     "categories": [
       "fullstack"
     ],
     "technologies": [
-      "django"
+      "python",
+      "django",
+      "html",
+      "css",
+      "javascript"
     ],
     "disclosure": "public",
-    "links": { "repository": "https://github.com/julitaiter/Patitas-Vet" },
+    "links": {
+      "repository": "https://github.com/julitaiter/Patitas-Vet"
+    },
+    "lastReviewed": "2026-12-29",
     "content": {
       "es": {
         "name": "Patitas-Vet",
-        "subtitle": "Aplicación web para una veterinaria",
-        "summary": "Consultá productos y servicios, reservá turnos y completá compras desde el carrito.",
-        "description": "La aplicación centraliza la consulta de productos y servicios, la reserva de turnos y la compra desde un carrito.",
+        "subtitle": "Gestión de servicios, turnos y compras de una veterinaria",
+        "summary": "Aplicación web que reúne un catálogo de productos y servicios, reserva de turnos, compras y herramientas de gestión para el personal.",
+        "description": "Proyecto transversal y final de la Diplomatura Django Framework de UTN.BA. Integra los recorridos de clientes y personal de una veterinaria, desde la consulta de servicios hasta la administración de turnos y pedidos.",
+        "audience": "Clientes de una veterinaria y personal encargado de gestionar la atención y la tienda.",
         "highlights": [
-          "Catálogo de productos y servicios",
-          "Reserva de turnos",
-          "Carrito y flujo de compra"
+          "Catálogo de productos y servicios con búsqueda y filtros.",
+          "Reserva de turnos según disponibilidad de salas y horarios.",
+          "Carrito, checkout y consulta de pedidos.",
+          "Gestión de productos, servicios, turnos y pedidos para el personal.",
+          "Validación de comprobantes de transferencia y seguimiento de estados."
         ],
+        "architecture": "Aplicación full stack en Django, con páginas renderizadas en servidor, formularios y reglas de negocio. La interfaz permite operar mediante flujos diferenciados para visitantes, clientes y personal.",
         "challenges": [
-          "Validar disponibilidad de salas para los turnos.",
-          "Comprobar existencias al confirmar una compra."
-        ]
+          "Validar la disponibilidad de salas y horarios para evitar reservas incompatibles.",
+          "Volver a comprobar precios y existencias al confirmar una compra.",
+          "Organizar permisos y recorridos diferentes según el rol, manteniendo el acceso de cada cliente a sus propios registros."
+        ],
+        "results": [
+          "Integra el catálogo, los turnos y el flujo de compra en una misma aplicación.",
+          "Demuestra la aplicación integral de conocimientos adquiridos en la diplomatura a un dominio concreto."
+        ],
+        "limitations": [
+          "Proyecto académico finalizado, sin despliegue público. Algunos servicios dependen de la configuración del entorno."
+        ],
+        "note": "Desarrollo individual realizado como proyecto transversal y final de la Diplomatura Django Framework.",
+        "stack": {
+          "backend": [
+            "python",
+            "django"
+          ],
+          "frontend": [
+            "html",
+            "css",
+            "javascript"
+          ]
+        }
       },
       "en": {
         "name": "Patitas-Vet",
-        "subtitle": "Web app for a veterinary clinic",
-        "summary": "Browse products and services, book appointments, and purchase items through a shopping cart.",
-        "description": "The application lets users browse products and services, book appointments, and make purchases through a shopping cart.",
+        "subtitle": "Veterinary clinic services, appointments, and purchases",
+        "summary": "A web application combining a product and service catalog, appointment booking, purchasing, and management tools for staff.",
+        "description": "The cross-course and final project of the Django Framework diploma program at UTN.BA. It integrates customer and staff workflows for a veterinary clinic, from browsing services to managing appointments and orders.",
+        "audience": "Veterinary clinic customers and staff responsible for care and store operations.",
         "highlights": [
-          "Product and service catalog",
-          "Appointment scheduling",
-          "Shopping cart and checkout"
+          "Searchable and filterable product and service catalog.",
+          "Appointment booking based on room and schedule availability.",
+          "Shopping cart, checkout, and order details.",
+          "Staff management of products, services, appointments, and orders.",
+          "Bank-transfer receipt review and status tracking."
         ],
+        "architecture": "A full-stack Django application with server-rendered pages, forms, and business rules. The interface supports separate workflows for visitors, customers, and staff.",
         "challenges": [
-          "Validate room availability for appointments.",
-          "Check inventory when a purchase is confirmed."
-        ]
+          "Validate room and schedule availability to prevent incompatible appointments.",
+          "Recheck prices and inventory when confirming purchases.",
+          "Organize role-based permissions and workflows while restricting customer access to their own records."
+        ],
+        "results": [
+          "Combines catalog, appointment, and purchase workflows in a single application.",
+          "Demonstrates the practical application of knowledge acquired during the diploma program to a defined domain."
+        ],
+        "limitations": [
+          "Completed academic project with no public deployment. Some services depend on environment configuration."
+        ],
+        "note": "Independent development as the cross-course and final project of the Django Framework diploma.",
+        "stack": {
+          "backend": [
+            "python",
+            "django"
+          ],
+          "frontend": [
+            "html",
+            "css",
+            "javascript"
+          ]
+        }
       }
     }
   }
